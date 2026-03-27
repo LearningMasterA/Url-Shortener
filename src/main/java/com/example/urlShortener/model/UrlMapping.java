@@ -23,8 +23,17 @@ public class UrlMapping {
     private String shortCode;
 
     private LocalDateTime createdAt;
+    private int clickCount;
 
-    public UrlMapping() {
+    public int getClickCount() {
+		return clickCount;
+	}
+
+	public void setClickCount(int clickCount) {
+		this.clickCount = clickCount;
+	}
+
+	public UrlMapping() {
 		super();
 		// TODO Auto-generated constructor stub
 	}
